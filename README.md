@@ -178,8 +178,8 @@ Movie and series platform.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Nezgova&show_icons=true&title_color=FF3B30&text_color=E8D5D5&icon_color=FF6B4A&bg_color=0A0000&border_color=8B0000&rank_icon=github" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nezgova&layout=compact&title_color=FF3B30&text_color=E8D5D5&bg_color=0A0000&border_color=8B0000" alt="Top languages"/>
+<img height="165" src="./profile/stats.svg" alt="GitHub stats"/>
+<img height="165" src="./profile/top-langs.svg" alt="Top languages"/>
 
 <img src="https://streak-stats.demolab.com?user=Nezgova&background=0A0000&ring=E01E1E&fire=FF6B4A&currStreakNum=FFFFFF&currStreakLabel=FF3B30&sideNums=E8D5D5&sideLabels=B11226&dates=A08080&stroke=8B0000&border=8B0000" alt="Contribution streak"/>
 
