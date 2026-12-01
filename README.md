@@ -183,7 +183,7 @@ Movie and series platform.
 
 <img src="https://streak-stats.demolab.com?user=Nezgova&background=0A0000&ring=E01E1E&fire=FF6B4A&currStreakNum=FFFFFF&currStreakLabel=FF3B30&sideNums=E8D5D5&sideLabels=B11226&dates=A08080&stroke=8B0000&border=8B0000" alt="Contribution streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Nezgova&bg_color=0A0000&color=FF3B30&line=E01E1E&point=FFFFFF&area=true&area_color=8B0000&hide_border=true&title_color=FF3B30" alt="Activity graph"/>
+<img src="./profile/snake.svg" width="100%" alt="Contribution snake eating the contribution graph"/>
 
 </div>
 
