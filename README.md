@@ -23,21 +23,14 @@ Building practical software products, from backend architecture and full-stack a
 
 I'm a **fourth-year Computer Science Engineering student at EMSI**, with a background in computer science at **Université Grenoble Alpes**. I enjoy taking ideas from concept to working software: understanding the problem, designing the architecture, building the product, and iterating on it.
 
-```python
-# nez.py  ·  ● running
-class Nez:
-    name       = "Mohamed Nezhari"
-    based_in   = "Marrakech, Morocco"
-    studying   = "Computer Science Engineering @ EMSI"
-    studied    = "L3 General Computer Science @ Université Grenoble Alpes"
-    focus      = ["software engineering", "backend systems", "applied AI", "technical leadership"]
-    building   = "AI-powered applications with local LLMs and API integrations"
-    interests  = ["clean backend architecture", "REST APIs", "security", "full-stack development"]
-    workflow   = ["Codex", "Claude Code", "OpenCode"]
-    leading    = "teams, events, and helping people grow"
-    learning   = ["software architecture", "AI engineering", "scalable product development"]
-    languages  = {"Arabic": "native", "French": "C1", "English": "C2"}
-```
+My main interests are **software engineering, backend systems, applied AI, and technical leadership**.
+
+- 🤖 Building AI-powered applications with local LLMs and API integrations
+- 🧱 Interested in clean backend architecture, REST APIs, security, and full-stack development
+- 🛠️ Using AI-assisted development tools such as Codex, Claude Code, and OpenCode as part of my workflow
+- 🤝 Enjoy leading teams, organizing events, and helping people grow
+- 🌱 Currently deepening my skills in software architecture, AI engineering, and scalable product development
+- 🌐 Languages: Arabic (native) · French (C1) · English (C2)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:0a0000,50:e01e1e,100:0a0000" width="100%" alt="divider"/>
 
